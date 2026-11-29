@@ -1,82 +1,82 @@
 [
   {
-    "id": "capulus-core-v4.10.4",
-    "date": "2026-11-24",
+    "id": "capulus-core-v4.12.3",
+    "date": "2026-11-29",
     "tag": "Fix",
-    "title": "capulus-core v4.10.4",
+    "title": "capulus-core v4.12.3",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.10.4"
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.12.3"
   },
   {
-    "id": "capulus-core-v4.10.3",
-    "date": "2026-11-24",
+    "id": "capulus-core-v4.12.2",
+    "date": "2026-11-29",
     "tag": "Fix",
-    "title": "capulus-core v4.10.3",
-    "body": "Behoben: ticket-gate: Mail-Endpunkt sendet im Hintergrund mit einem Wiederholungsversuch",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.10.3"
+    "title": "capulus-core v4.12.2",
+    "body": "Behoben: isc-rechnungs-bot: auf neue Rechnungsliste und Teilnehmerzeilen warten statt alte oder leere Liste zu lesen",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.12.2"
   },
   {
-    "id": "capulus-core-v4.10.2",
-    "date": "2026-11-24",
+    "id": "capulus-core-v4.12.1",
+    "date": "2026-11-29",
     "tag": "Fix",
-    "title": "capulus-core v4.10.2",
-    "body": "Behoben: plaudi: Tunnelregel für plaudi-prod.pkr-lab.de zum PROD-Traefik",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.10.2"
-  },
-  {
-    "id": "capulus-core-v4.10.1",
-    "date": "2026-11-24",
-    "tag": "Fix",
-    "title": "capulus-core v4.10.1",
+    "title": "capulus-core v4.12.1",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.10.1"
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.12.1"
   },
   {
-    "id": "capulus-core-v4.10.0",
-    "date": "2026-11-24",
+    "id": "capulus-core-v4.12.0",
+    "date": "2026-11-29",
     "tag": "Feature",
-    "title": "capulus-core v4.10.0",
-    "body": "Neu: plaudi: add new chatbot; plaudi: Chat mit Claude auf PROD unter plaudi-prod.pkr-lab.de; plaudi: new changes to chat und 1 weitere",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.10.0"
+    "title": "capulus-core v4.12.0",
+    "body": "Neu: isc-rechnungs-bot: Image-Build mit Dockerfile und Eintrag in build-images.yml",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.12.0"
   },
   {
-    "id": "capulus-core-v4.9.1",
-    "date": "2026-11-24",
+    "id": "capulus-core-v4.11.2",
+    "date": "2026-11-29",
     "tag": "Fix",
-    "title": "capulus-core v4.9.1",
-    "body": "Behoben: monitoring: Karten im Rhein-Dashboard ohne WebGL darstellen",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.9.1"
+    "title": "capulus-core v4.11.2",
+    "body": "Behoben: isc-rechnungs-bot: playwright-Typen der news-bot-Quellen auf die Typdatei des eigenen Pakets umleiten",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.11.2"
   },
   {
-    "id": "capulus-core-v4.9.0",
-    "date": "2026-11-24",
-    "tag": "Feature",
-    "title": "capulus-core v4.9.0",
-    "body": "Neu: monitoring: Rhein-Dashboard um Landespegel in Rheinland-Pfalz ergänzen",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.9.0"
-  },
-  {
-    "id": "capulus-core-v4.8.1",
-    "date": "2026-11-24",
+    "id": "capulus-core-v4.11.1",
+    "date": "2026-11-29",
     "tag": "Fix",
-    "title": "capulus-core v4.8.1",
+    "title": "capulus-core v4.11.1",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.8.1"
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.11.1"
   },
   {
-    "id": "capulus-core-v4.8.0",
-    "date": "2026-11-24",
+    "id": "capulus-core-v4.11.0",
+    "date": "2026-11-29",
     "tag": "Feature",
-    "title": "capulus-core v4.8.0",
-    "body": "Neu: deps: Update argocd/apps/tech/alert-caller; deps: Update argocd/apps/tech/uptime-kuma; deps: Update github/codeql-action action to v4.39.4 und 1 weitere",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.8.0"
+    "title": "capulus-core v4.11.0",
+    "body": "Neu: isc-rechnungs-bot: neuer Bot für Rechnung, Zahlungserinnerung und Mahnung im ISC-Seminar; isc-rechnungs-bot: SealedSecret, Namespace im Bootstrap und n8n-Workflow",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.11.0"
   },
   {
-    "id": "capulus-core-v4.7.0",
-    "date": "2026-11-24",
+    "id": "capulus-ansible-v1.19.0",
+    "date": "2026-11-29",
     "tag": "Feature",
-    "title": "capulus-core v4.7.0",
-    "body": "Neu: Add ISC Manager Bot configuration and workflows; add mitgliedschaftSuchbegriff configuration and enhance address saving logic; auth: enhance authorization mechanism with HMAC for improved security und 12 weitere. Behoben: ci: remove npm caching for isc-news-bot and isc-manager-bot jobs; isc-manager-bot: Nummernsu…",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.7.0"
+    "title": "capulus-ansible v1.19.0",
+    "body": "Neu: argocd: Namespace isc-rechnungs-bot für den neuen ISC-Rechnungs-Bot",
+    "url": "https://github.com/pkr-lab/capulus-ansible/releases/tag/v1.19.0"
+  },
+  {
+    "id": "capulus-ansible-v1.18.6",
+    "date": "2026-11-29",
+    "tag": "Fix",
+    "title": "capulus-ansible v1.18.6",
+    "body": "Release veröffentlicht.",
+    "url": "https://github.com/pkr-lab/capulus-ansible/releases/tag/v1.18.6"
+  },
+  {
+    "id": "capulus-ansible-v1.18.5",
+    "date": "2026-11-29",
+    "tag": "Fix",
+    "title": "capulus-ansible v1.18.5",
+    "body": "Behoben: argocd: add isc-manager-bot to workloads and refined namespaces",
+    "url": "https://github.com/pkr-lab/capulus-ansible/releases/tag/v1.18.5"
   }
 ]
