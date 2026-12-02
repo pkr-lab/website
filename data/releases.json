@@ -1,82 +1,82 @@
 [
   {
-    "id": "capulus-core-v4.13.3",
-    "date": "2026-12-01",
+    "id": "capulus-core-v4.13.17",
+    "date": "2026-12-02",
     "tag": "Fix",
-    "title": "capulus-core v4.13.3",
-    "body": "Behoben: monitoring: Rhein-Banner zeigt Textfelder an",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.3"
-  },
-  {
-    "id": "capulus-core-v4.13.2",
-    "date": "2026-12-01",
-    "tag": "Fix",
-    "title": "capulus-core v4.13.2",
-    "body": "Behoben: monitoring: Rhein-Banner zeigt Schifffahrt auch bei gewähltem Landespegel",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.2"
-  },
-  {
-    "id": "capulus-core-v4.13.1",
-    "date": "2026-12-01",
-    "tag": "Fix",
-    "title": "capulus-core v4.13.1",
+    "title": "capulus-core v4.13.17",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.1"
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.17"
   },
   {
-    "id": "capulus-core-v4.13.0",
-    "date": "2026-12-01",
-    "tag": "Feature",
-    "title": "capulus-core v4.13.0",
-    "body": "Neu: deps: Update binwiederhier/ntfy Docker tag to v2.38.2; deps: Update dependency @types/node to v26.6.11; deps: Update dependency @types/node to v26.6.11 und 2 weitere",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.0"
-  },
-  {
-    "id": "capulus-core-v4.12.3",
-    "date": "2026-11-29",
+    "id": "capulus-core-v4.13.16",
+    "date": "2026-12-02",
     "tag": "Fix",
-    "title": "capulus-core v4.12.3",
+    "title": "capulus-core v4.13.16",
+    "body": "Behoben: isc-manager-bot: Festnetz nur noch als Handy-Rückfall eintragen, das ISC verwirft den Kontakttyp",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.16"
+  },
+  {
+    "id": "capulus-core-v4.13.15",
+    "date": "2026-12-02",
+    "tag": "Fix",
+    "title": "capulus-core v4.13.15",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.12.3"
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.15"
   },
   {
-    "id": "capulus-core-v4.12.2",
-    "date": "2026-11-29",
+    "id": "capulus-core-v4.13.14",
+    "date": "2026-12-02",
     "tag": "Fix",
-    "title": "capulus-core v4.12.2",
-    "body": "Behoben: isc-rechnungs-bot: auf neue Rechnungsliste und Teilnehmerzeilen warten statt alte oder leere Liste zu lesen",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.12.2"
+    "title": "capulus-core v4.13.14",
+    "body": "Behoben: isc-manager-bot: Antwort beim Speichern der Kontakte auswerten, Mitgliedschaft vor Kontakten, googlemail wie gmail",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.14"
   },
   {
-    "id": "capulus-core-v4.12.1",
-    "date": "2026-11-29",
+    "id": "capulus-core-v4.13.13",
+    "date": "2026-12-02",
     "tag": "Fix",
-    "title": "capulus-core v4.12.1",
+    "title": "capulus-core v4.13.13",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.12.1"
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.13"
   },
   {
-    "id": "capulus-core-v4.12.0",
-    "date": "2026-11-29",
-    "tag": "Feature",
-    "title": "capulus-core v4.12.0",
-    "body": "Neu: isc-rechnungs-bot: Image-Build mit Dockerfile und Eintrag in build-images.yml",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.12.0"
-  },
-  {
-    "id": "capulus-core-v4.11.2",
-    "date": "2026-11-29",
+    "id": "capulus-core-v4.13.12",
+    "date": "2026-12-02",
     "tag": "Fix",
-    "title": "capulus-core v4.11.2",
-    "body": "Behoben: isc-rechnungs-bot: playwright-Typen der news-bot-Quellen auf die Typdatei des eigenen Pakets umleiten",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.11.2"
+    "title": "capulus-core v4.13.12",
+    "body": "Behoben: isc-manager-bot: Kontakte mit dem SEWOBE-Stand überschreiben",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.12"
   },
   {
-    "id": "capulus-core-v4.11.1",
-    "date": "2026-11-29",
+    "id": "capulus-core-v4.13.11",
+    "date": "2026-12-02",
     "tag": "Fix",
-    "title": "capulus-core v4.11.1",
+    "title": "capulus-core v4.13.11",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.11.1"
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.11"
+  },
+  {
+    "id": "capulus-core-v4.13.10",
+    "date": "2026-12-02",
+    "tag": "Fix",
+    "title": "capulus-core v4.13.10",
+    "body": "Behoben: isc-manager-bot: Abgleich im Workflow per Schleife nacheinander ausführen; isc-manager-bot: Kontakte nur ergänzen, abweichende Werte als Warnung melden; isc-manager-bot: Telefonnummern nach Ziffern vergleichen und 1 weitere",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.10"
+  },
+  {
+    "id": "capulus-core-v4.13.9",
+    "date": "2026-12-02",
+    "tag": "Fix",
+    "title": "capulus-core v4.13.9",
+    "body": "Release veröffentlicht.",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.9"
+  },
+  {
+    "id": "capulus-core-v4.13.8",
+    "date": "2026-12-02",
+    "tag": "Fix",
+    "title": "capulus-core v4.13.8",
+    "body": "Behoben: isc-manager-bot: Mitgliedschaft aus der Personenliste lesen, Abgleich im Workflow nacheinander",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.13.8"
   }
 ]
