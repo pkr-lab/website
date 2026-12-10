@@ -1,5 +1,37 @@
 [
   {
+    "id": "capulus-wiki-sync-v1.2.3",
+    "date": "2026-12-10",
+    "tag": "Fix",
+    "title": "capulus-wiki-sync v1.2.3",
+    "body": "Release veröffentlicht.",
+    "url": "https://github.com/pkr-lab/capulus-wiki-sync/releases/tag/v1.2.3"
+  },
+  {
+    "id": "capulus-wiki-sync-v1.2.2",
+    "date": "2026-12-10",
+    "tag": "Fix",
+    "title": "capulus-wiki-sync v1.2.2",
+    "body": "Release veröffentlicht.",
+    "url": "https://github.com/pkr-lab/capulus-wiki-sync/releases/tag/v1.2.2"
+  },
+  {
+    "id": "capulus-ios-v1.2.4",
+    "date": "2026-12-10",
+    "tag": "Fix",
+    "title": "capulus-ios v1.2.4",
+    "body": "Release veröffentlicht.",
+    "url": "https://github.com/pkr-lab/capulus-ios/releases/tag/v1.2.4"
+  },
+  {
+    "id": "capulus-core-v4.24.0",
+    "date": "2026-12-10",
+    "tag": "Feature",
+    "title": "capulus-core v4.24.0",
+    "body": "Neu: n8n: Mail-Layout und Teams-Karte zentral in Publish (mailLayout)",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.24.0"
+  },
+  {
     "id": "capulus-core-v4.23.3",
     "date": "2026-12-09",
     "tag": "Fix",
@@ -46,37 +78,5 @@
     "title": "capulus-core v4.21.0",
     "body": "Neu: deps: Update actions/setup-go action to v7.1.0",
     "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.21.0"
-  },
-  {
-    "id": "capulus-core-v4.20.2",
-    "date": "2026-12-08",
-    "tag": "Fix",
-    "title": "capulus-core v4.20.2",
-    "body": "Behoben: n8n: fertige Teams-Karte fuer Release- und Ausfall-Mails",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.20.2"
-  },
-  {
-    "id": "capulus-core-v4.20.1",
-    "date": "2026-12-08",
-    "tag": "Fix",
-    "title": "capulus-core v4.20.1",
-    "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.20.1"
-  },
-  {
-    "id": "capulus-core-v4.20.0",
-    "date": "2026-12-08",
-    "tag": "Feature",
-    "title": "capulus-core v4.20.0",
-    "body": "Neu: n8n: ELWIS-Meldungen im Rhein-Dashboard anzeigen, nur Absender abo@elwis.de. Behoben: ELWIS: tell if crossing is allowed",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.20.0"
-  },
-  {
-    "id": "capulus-core-v4.19.0",
-    "date": "2026-12-08",
-    "tag": "Feature",
-    "title": "capulus-core v4.19.0",
-    "body": "Neu: n8n: ausfall- und release-mails mit pr-texten",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.19.0"
   }
 ]
