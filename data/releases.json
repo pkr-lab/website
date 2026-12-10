@@ -1,5 +1,53 @@
 [
   {
+    "id": "capulus-core-v4.23.3",
+    "date": "2026-12-09",
+    "tag": "Fix",
+    "title": "capulus-core v4.23.3",
+    "body": "Behoben: n8n: veraltete restic-sperren vor dem backup entfernen",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.23.3"
+  },
+  {
+    "id": "capulus-core-v4.23.2",
+    "date": "2026-12-09",
+    "tag": "Fix",
+    "title": "capulus-core v4.23.2",
+    "body": "Behoben: n8n: backup-job mit 1 GiB, watchdog speichert erfolgreiche laeufe nicht",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.23.2"
+  },
+  {
+    "id": "capulus-core-v4.23.1",
+    "date": "2026-12-09",
+    "tag": "Fix",
+    "title": "capulus-core v4.23.1",
+    "body": "Release veröffentlicht.",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.23.1"
+  },
+  {
+    "id": "capulus-core-v4.23.0",
+    "date": "2026-12-09",
+    "tag": "Feature",
+    "title": "capulus-core v4.23.0",
+    "body": "Neu: deps: Update alpine Docker tag to v3.25.0; deps: Update argocd/apps/tech/alert-caller; deps: Update azure/setup-helm action to v5.1.0 und 2 weitere",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.23.0"
+  },
+  {
+    "id": "capulus-core-v4.22.0",
+    "date": "2026-12-09",
+    "tag": "Feature",
+    "title": "capulus-core v4.22.0",
+    "body": "Neu: deps: Update actions/setup-node action to v7.2.0; deps: Update alpine Docker tag to v3.25.0",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.22.0"
+  },
+  {
+    "id": "capulus-core-v4.21.0",
+    "date": "2026-12-09",
+    "tag": "Feature",
+    "title": "capulus-core v4.21.0",
+    "body": "Neu: deps: Update actions/setup-go action to v7.1.0",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.21.0"
+  },
+  {
     "id": "capulus-core-v4.20.2",
     "date": "2026-12-08",
     "tag": "Fix",
@@ -30,53 +78,5 @@
     "title": "capulus-core v4.19.0",
     "body": "Neu: n8n: ausfall- und release-mails mit pr-texten",
     "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.19.0"
-  },
-  {
-    "id": "capulus-ansible-v1.19.2",
-    "date": "2026-12-08",
-    "tag": "Fix",
-    "title": "capulus-ansible v1.19.2",
-    "body": "Behoben: k3s_reboot_guard: schleifen ohne peers nicht mehr auf undefiniertes item delegieren; ufw: ufw-tasks bei kurzzeitigem iptables-wettlauf wiederholen",
-    "url": "https://github.com/pkr-lab/capulus-ansible/releases/tag/v1.19.2"
-  },
-  {
-    "id": "capulus-core-v4.18.1",
-    "date": "2026-12-08",
-    "tag": "Fix",
-    "title": "capulus-core v4.18.1",
-    "body": "Behoben: ci: node_modules des isc-rechnungs-bot aus git entfernen",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.18.1"
-  },
-  {
-    "id": "capulus-core-v4.18.0",
-    "date": "2026-12-08",
-    "tag": "Feature",
-    "title": "capulus-core v4.18.0",
-    "body": "Neu: deps: Update renovatebot/github-action action to v46.3.15",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.18.0"
-  },
-  {
-    "id": "capulus-core-v4.17.0",
-    "date": "2026-12-08",
-    "tag": "Feature",
-    "title": "capulus-core v4.17.0",
-    "body": "Neu: deps: Update Helm release metallb to v0.16.2; deps: Update pkr-lab/.github action to v1.2.1",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.17.0"
-  },
-  {
-    "id": "capulus-core-v4.16.3",
-    "date": "2026-12-08",
-    "tag": "Fix",
-    "title": "capulus-core v4.16.3",
-    "body": "Behoben: renovate: prs für charts, postgres-major und nextcloud statt sperre",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.16.3"
-  },
-  {
-    "id": "capulus-core-v4.16.2",
-    "date": "2026-12-08",
-    "tag": "Fix",
-    "title": "capulus-core v4.16.2",
-    "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.16.2"
   }
 ]
