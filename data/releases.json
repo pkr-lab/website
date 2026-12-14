@@ -1,5 +1,45 @@
 [
   {
+    "id": "capulus-core-v4.29.1",
+    "date": "2026-12-14",
+    "tag": "Fix",
+    "title": "capulus-core v4.29.1",
+    "body": "Release veröffentlicht.",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.29.1"
+  },
+  {
+    "id": "capulus-core-v4.29.0",
+    "date": "2026-12-14",
+    "tag": "Feature",
+    "title": "capulus-core v4.29.0",
+    "body": "Neu: deps: Update argocd/apps/tech/logging; deps: Update dependency flatbuffers to v26; deps: Update dependency tailscale/tailscale to v1.106.5 und 5 weitere",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.29.0"
+  },
+  {
+    "id": "capulus-ios-v1.2.5",
+    "date": "2026-12-14",
+    "tag": "Fix",
+    "title": "capulus-ios v1.2.5",
+    "body": "Release veröffentlicht.",
+    "url": "https://github.com/pkr-lab/capulus-ios/releases/tag/v1.2.5"
+  },
+  {
+    "id": "capulus-ansible-v1.19.3",
+    "date": "2026-12-14",
+    "tag": "Fix",
+    "title": "capulus-ansible v1.19.3",
+    "body": "Behoben: k3s: ungueltiges kubelet-flag image-maximum-gc-age entfernen",
+    "url": "https://github.com/pkr-lab/capulus-ansible/releases/tag/v1.19.3"
+  },
+  {
+    "id": "capulus-core-v4.28.0",
+    "date": "2026-12-14",
+    "tag": "Feature",
+    "title": "capulus-core v4.28.0",
+    "body": "Neu: deps: Update argocd/apps/tech/isc-news-bot; deps: Update argocd/apps/tech/isc-rechnungs-bot; deps: Update dependency protobuf to v7.37.0 und 4 weitere",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.28.0"
+  },
+  {
     "id": "capulus-core-v4.27.3",
     "date": "2026-12-13",
     "tag": "Fix",
@@ -38,45 +78,5 @@
     "title": "capulus-core v4.26.0",
     "body": "Neu: deps: Update argocd/apps/prod/paperless-ngx; deps: Update argocd/apps/tech/isc-manager-bot; deps: Update argocd/apps/tech/mattermost und 14 weitere",
     "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.26.0"
-  },
-  {
-    "id": "capulus-core-v4.25.0",
-    "date": "2026-12-13",
-    "tag": "Feature",
-    "title": "capulus-core v4.25.0",
-    "body": "Neu: mdm: Konfigurationen über den iPad-Gruppen, Small Config ohne Ausbildungs-Profile",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.25.0"
-  },
-  {
-    "id": "capulus-wiki-sync-v1.2.3",
-    "date": "2026-12-10",
-    "tag": "Fix",
-    "title": "capulus-wiki-sync v1.2.3",
-    "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-wiki-sync/releases/tag/v1.2.3"
-  },
-  {
-    "id": "capulus-wiki-sync-v1.2.2",
-    "date": "2026-12-10",
-    "tag": "Fix",
-    "title": "capulus-wiki-sync v1.2.2",
-    "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-wiki-sync/releases/tag/v1.2.2"
-  },
-  {
-    "id": "capulus-ios-v1.2.4",
-    "date": "2026-12-10",
-    "tag": "Fix",
-    "title": "capulus-ios v1.2.4",
-    "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-ios/releases/tag/v1.2.4"
-  },
-  {
-    "id": "capulus-core-v4.24.0",
-    "date": "2026-12-10",
-    "tag": "Feature",
-    "title": "capulus-core v4.24.0",
-    "body": "Neu: n8n: Mail-Layout und Teams-Karte zentral in Publish (mailLayout)",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.24.0"
   }
 ]
