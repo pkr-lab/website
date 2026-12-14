@@ -1,5 +1,53 @@
 [
   {
+    "id": "capulus-core-v4.27.3",
+    "date": "2026-12-13",
+    "tag": "Fix",
+    "title": "capulus-core v4.27.3",
+    "body": "Behoben: n8n: leerzeilen zwischen absaetzen im zammad-ki-entwurf",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.27.3"
+  },
+  {
+    "id": "capulus-core-v4.27.2",
+    "date": "2026-12-13",
+    "tag": "Fix",
+    "title": "capulus-core v4.27.2",
+    "body": "Behoben: n8n: watchdog startet ausgefallene trigger neu",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.27.2"
+  },
+  {
+    "id": "capulus-core-v4.27.1",
+    "date": "2026-12-13",
+    "tag": "Fix",
+    "title": "capulus-core v4.27.1",
+    "body": "Release veröffentlicht.",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.27.1"
+  },
+  {
+    "id": "capulus-core-v4.27.0",
+    "date": "2026-12-13",
+    "tag": "Feature",
+    "title": "capulus-core v4.27.0",
+    "body": "Neu: mdm-apps: mdm-apps-load and check add list; mdm: Konfigurationen im App-Abgleich, Small Config ohne Ausbildungs-Apps",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.27.0"
+  },
+  {
+    "id": "capulus-core-v4.26.0",
+    "date": "2026-12-13",
+    "tag": "Feature",
+    "title": "capulus-core v4.26.0",
+    "body": "Neu: deps: Update argocd/apps/prod/paperless-ngx; deps: Update argocd/apps/tech/isc-manager-bot; deps: Update argocd/apps/tech/mattermost und 14 weitere",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.26.0"
+  },
+  {
+    "id": "capulus-core-v4.25.0",
+    "date": "2026-12-13",
+    "tag": "Feature",
+    "title": "capulus-core v4.25.0",
+    "body": "Neu: mdm: Konfigurationen über den iPad-Gruppen, Small Config ohne Ausbildungs-Profile",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.25.0"
+  },
+  {
     "id": "capulus-wiki-sync-v1.2.3",
     "date": "2026-12-10",
     "tag": "Fix",
@@ -30,53 +78,5 @@
     "title": "capulus-core v4.24.0",
     "body": "Neu: n8n: Mail-Layout und Teams-Karte zentral in Publish (mailLayout)",
     "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.24.0"
-  },
-  {
-    "id": "capulus-core-v4.23.3",
-    "date": "2026-12-09",
-    "tag": "Fix",
-    "title": "capulus-core v4.23.3",
-    "body": "Behoben: n8n: veraltete restic-sperren vor dem backup entfernen",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.23.3"
-  },
-  {
-    "id": "capulus-core-v4.23.2",
-    "date": "2026-12-09",
-    "tag": "Fix",
-    "title": "capulus-core v4.23.2",
-    "body": "Behoben: n8n: backup-job mit 1 GiB, watchdog speichert erfolgreiche laeufe nicht",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.23.2"
-  },
-  {
-    "id": "capulus-core-v4.23.1",
-    "date": "2026-12-09",
-    "tag": "Fix",
-    "title": "capulus-core v4.23.1",
-    "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.23.1"
-  },
-  {
-    "id": "capulus-core-v4.23.0",
-    "date": "2026-12-09",
-    "tag": "Feature",
-    "title": "capulus-core v4.23.0",
-    "body": "Neu: deps: Update alpine Docker tag to v3.25.0; deps: Update argocd/apps/tech/alert-caller; deps: Update azure/setup-helm action to v5.1.0 und 2 weitere",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.23.0"
-  },
-  {
-    "id": "capulus-core-v4.22.0",
-    "date": "2026-12-09",
-    "tag": "Feature",
-    "title": "capulus-core v4.22.0",
-    "body": "Neu: deps: Update actions/setup-node action to v7.2.0; deps: Update alpine Docker tag to v3.25.0",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.22.0"
-  },
-  {
-    "id": "capulus-core-v4.21.0",
-    "date": "2026-12-09",
-    "tag": "Feature",
-    "title": "capulus-core v4.21.0",
-    "body": "Neu: deps: Update actions/setup-go action to v7.1.0",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.21.0"
   }
 ]
