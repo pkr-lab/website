@@ -4,48 +4,96 @@
     "name": "capulus-core",
     "summary": "GitOps-Repository des Homelabs: ArgoCD-Applications für die drei k3s-Cluster TECH, PROD und ENTW, Promotion-Kette und Token-Register.",
     "stack": ["Helm", "ArgoCD", "Go", "TypeScript"],
-    "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/capulus/capulus-core"
+    "docs": "https://wiki-prod.pkr-lab.de/docs/capulus/capulus-core"
   },
   {
     "repo": "capulus-ansible",
     "name": "capulus-ansible",
     "summary": "Ansible-Playbooks und Rollen: provisionieren die Ubuntu-Hosts, die k3s-Cluster, Kiosk-Raspberry-Pis und die Host-Dienste.",
     "stack": ["Ansible", "k3s", "Semaphore"],
-    "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/capulus/capulus-ansible"
+    "docs": "https://wiki-prod.pkr-lab.de/docs/capulus/capulus-ansible"
   },
   {
     "repo": "capulus-ios",
     "name": "capulus-ios",
     "summary": "SwiftUI-App „Homeserver Dashboard“ für iPhone und iPad: Alarme, Host-Metriken und Dienststatus des Homelabs.",
     "stack": ["Swift", "SwiftUI"],
-    "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/capulus/capulus-ios"
+    "docs": "https://wiki-prod.pkr-lab.de/docs/capulus/capulus-ios"
   },
   {
     "repo": "capulus-wiki-sync",
     "name": "capulus-wiki-sync",
     "summary": "Spiegelt das Docs-Repo als Seitenbaum nach Wiki.js, mit umgeschriebenen Links und Bildern.",
     "stack": ["Python", "Docker", "Wiki.js"],
-    "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/capulus/capulus-core/0b000-projekt/0b006-wikisync"
+    "docs": "https://wiki-prod.pkr-lab.de/docs/capulus/capulus-core/0b000-projekt/0b006-wikisync"
   },
   {
     "repo": "capulus-operator",
     "name": "capulus-operator",
     "summary": "Kubernetes-Operator des Homelabs: löst CronJobs und manuelle Abläufe durch deklarative Ressourcen ab, bisher Backups mit restic, SQLite und Postgres.",
     "stack": ["Go", "Kubernetes", "restic"],
-    "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/capulus/capulus-operator"
+    "docs": "https://wiki-prod.pkr-lab.de/docs/capulus/capulus-operator"
   },
   {
     "repo": "cubi",
     "name": "cubi",
     "summary": "Interaktives Terminal-Werkzeug für den Kubernetes-Alltag: ArgoCD, Kubernetes, Helm, Tailscale, GitHub und SSH in einem Menü.",
     "stack": ["Python", "Terminal"],
-    "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/cubi"
+    "docs": "https://wiki-prod.pkr-lab.de/docs/cubi"
   },
   {
     "repo": "ui-terminal-config",
     "name": "ui-terminal-config",
     "summary": "Skript für Ubuntu Desktop: Starship-Prompt mit Konfiguration, Nerd Font und optional KI-Kommandozeilenwerkzeuge.",
     "stack": ["Shell", "Starship"],
-    "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/ui-terminal-config"
+    "docs": "https://wiki-prod.pkr-lab.de/docs/ui-terminal-config"
+  },
+  {
+    "repo": "DocFlowEngine",
+    "name": "DocFlowEngine",
+    "summary": "PowerShell-Modul: überwacht Quellordner, erkennt neue Dokumente, benennt sie nach Regeln um und kopiert sie in eine Zielstruktur.",
+    "stack": ["PowerShell"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/docflowengine"
+  },
+  {
+    "repo": "Scripts",
+    "name": "Scripts",
+    "summary": "Skriptsammlung für die Windows-Administration: Updates, Richtlinien, Personalisierung, Inventur und Monitoring.",
+    "stack": ["PowerShell", "Bash"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/powershell"
+  },
+  {
+    "repo": "chatbot",
+    "name": "Plaudi",
+    "summary": "Selbst gehosteter Chat mit eigenem Verlauf je Chat, Anzeige von Nutzungslimit und Kontext und automatischem Wechsel zwischen mehreren API-Konten.",
+    "stack": ["Node.js", "Docker"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/capulus/capulus-core/01000-prod/01300-assistenz/01301-plaudi"
+  },
+  {
+    "repo": "platform-foundations",
+    "name": "platform-foundations",
+    "summary": "Azubi-Lab zur Kubernetes-Cluster-Administration mit Fokus auf Infrastructure as Code: Module mit Lernzielen, Aufgaben und Checklisten.",
+    "stack": ["Kubernetes", "IaC"]
+  },
+  {
+    "repo": "website",
+    "name": "EDV-Kretzer",
+    "summary": "Statische Website von EDV-Kretzer: Homelab-Projekt capulus, Anwendungskatalog, iOS-App und Updates mit Live-Status.",
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/edv-kretzer"
+  },
+  {
+    "repo": "docs",
+    "name": "pkr-lab-docs",
+    "summary": "Zentrale Dokumentation aller pkr-lab-Projekte, die ein Sync ins Wiki spiegelt.",
+    "stack": ["Markdown", "Wiki.js"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs"
+  },
+  {
+    "repo": ".github",
+    "name": ".github",
+    "summary": "Wiederverwendbare GitHub-Workflows für alle pkr-lab-Repos: automatische Releases aus Conventional Commits und Commit-Prüfung auf Pull Requests.",
+    "stack": ["GitHub Actions"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/github-workflows"
   }
 ]
