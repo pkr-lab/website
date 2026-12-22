@@ -47,5 +47,53 @@
     "summary": "Skript für Ubuntu Desktop: Starship-Prompt mit Konfiguration, Nerd Font und optional KI-Kommandozeilenwerkzeuge.",
     "stack": ["Shell", "Starship"],
     "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/ui-terminal-config"
+  },
+  {
+    "repo": "DocFlowEngine",
+    "name": "DocFlowEngine",
+    "summary": "PowerShell-Modul: überwacht Quellordner, erkennt neue Dokumente, benennt sie nach Regeln um und kopiert sie in eine Zielstruktur.",
+    "stack": ["PowerShell"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/docflowengine"
+  },
+  {
+    "repo": "Scripts",
+    "name": "Scripts",
+    "summary": "Skriptsammlung für die Windows-Administration: Updates, Richtlinien, Personalisierung, Inventur und Monitoring.",
+    "stack": ["PowerShell", "Bash"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/powershell"
+  },
+  {
+    "repo": "chatbot",
+    "name": "Plaudi",
+    "summary": "Selbst gehosteter Chat mit eigenem Verlauf je Chat, Anzeige von Nutzungslimit und Kontext und automatischem Wechsel zwischen mehreren API-Konten.",
+    "stack": ["Node.js", "Docker"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/capulus/capulus-core/01000-prod/01300-assistenz/01301-plaudi"
+  },
+  {
+    "repo": "platform-foundations",
+    "name": "platform-foundations",
+    "summary": "Azubi-Lab zur Kubernetes-Cluster-Administration mit Fokus auf Infrastructure as Code: Module mit Lernzielen, Aufgaben und Checklisten.",
+    "stack": ["Kubernetes", "IaC"]
+  },
+  {
+    "repo": "website",
+    "name": "EDV-Kretzer",
+    "summary": "Statische Website von EDV-Kretzer: Homelab-Projekt capulus, Anwendungskatalog, iOS-App und Updates mit Live-Status.",
+    "stack": ["HTML", "CSS", "JavaScript"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/edv-kretzer"
+  },
+  {
+    "repo": "docs",
+    "name": "pkr-lab-docs",
+    "summary": "Zentrale Dokumentation aller pkr-lab-Projekte, die ein Sync ins Wiki spiegelt.",
+    "stack": ["Markdown", "Wiki.js"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs"
+  },
+  {
+    "repo": ".github",
+    "name": ".github",
+    "summary": "Wiederverwendbare GitHub-Workflows für alle pkr-lab-Repos: automatische Releases aus Conventional Commits und Commit-Prüfung auf Pull Requests.",
+    "stack": ["GitHub Actions"],
+    "docs": "https://wiki-prod.pkr-lab.de/docs/github-workflows"
   }
 ]

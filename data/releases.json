@@ -1,82 +1,82 @@
 [
   {
-    "id": "capulus-core-v4.29.1",
-    "date": "2026-12-14",
+    "id": "capulus-wiki-sync-v1.2.5",
+    "date": "2026-12-22",
     "tag": "Fix",
-    "title": "capulus-core v4.29.1",
+    "title": "capulus-wiki-sync v1.2.5",
+    "body": "Behoben: capulus-wiki-sync: Exclude-Default auf Archiv-Pfad der neuen Doku-Struktur",
+    "url": "https://github.com/pkr-lab/capulus-wiki-sync/releases/tag/v1.2.5"
+  },
+  {
+    "id": "capulus-ios-v1.2.7",
+    "date": "2026-12-22",
+    "tag": "Fix",
+    "title": "capulus-ios v1.2.7",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.29.1"
+    "url": "https://github.com/pkr-lab/capulus-ios/releases/tag/v1.2.7"
   },
   {
-    "id": "capulus-core-v4.29.0",
-    "date": "2026-12-14",
-    "tag": "Feature",
-    "title": "capulus-core v4.29.0",
-    "body": "Neu: deps: Update argocd/apps/tech/logging; deps: Update dependency flatbuffers to v26; deps: Update dependency tailscale/tailscale to v1.106.5 und 5 weitere",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.29.0"
-  },
-  {
-    "id": "capulus-ios-v1.2.5",
-    "date": "2026-12-14",
+    "id": "capulus-ansible-v1.21.1",
+    "date": "2026-12-22",
     "tag": "Fix",
-    "title": "capulus-ios v1.2.5",
+    "title": "capulus-ansible v1.21.1",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-ios/releases/tag/v1.2.5"
+    "url": "https://github.com/pkr-lab/capulus-ansible/releases/tag/v1.21.1"
   },
   {
-    "id": "capulus-ansible-v1.19.3",
-    "date": "2026-12-14",
+    "id": "capulus-core-v4.61.1",
+    "date": "2026-12-22",
     "tag": "Fix",
-    "title": "capulus-ansible v1.19.3",
-    "body": "Behoben: k3s: ungueltiges kubelet-flag image-maximum-gc-age entfernen",
-    "url": "https://github.com/pkr-lab/capulus-ansible/releases/tag/v1.19.3"
-  },
-  {
-    "id": "capulus-core-v4.28.0",
-    "date": "2026-12-14",
-    "tag": "Feature",
-    "title": "capulus-core v4.28.0",
-    "body": "Neu: deps: Update argocd/apps/tech/isc-news-bot; deps: Update argocd/apps/tech/isc-rechnungs-bot; deps: Update dependency protobuf to v7.37.0 und 4 weitere",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.28.0"
-  },
-  {
-    "id": "capulus-core-v4.27.3",
-    "date": "2026-12-13",
-    "tag": "Fix",
-    "title": "capulus-core v4.27.3",
-    "body": "Behoben: n8n: leerzeilen zwischen absaetzen im zammad-ki-entwurf",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.27.3"
-  },
-  {
-    "id": "capulus-core-v4.27.2",
-    "date": "2026-12-13",
-    "tag": "Fix",
-    "title": "capulus-core v4.27.2",
-    "body": "Behoben: n8n: watchdog startet ausgefallene trigger neu",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.27.2"
-  },
-  {
-    "id": "capulus-core-v4.27.1",
-    "date": "2026-12-13",
-    "tag": "Fix",
-    "title": "capulus-core v4.27.1",
+    "title": "capulus-core v4.61.1",
     "body": "Release veröffentlicht.",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.27.1"
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.61.1"
   },
   {
-    "id": "capulus-core-v4.27.0",
-    "date": "2026-12-13",
+    "id": "capulus-core-v4.61.0",
+    "date": "2026-12-22",
     "tag": "Feature",
-    "title": "capulus-core v4.27.0",
-    "body": "Neu: mdm-apps: mdm-apps-load and check add list; mdm: Konfigurationen im App-Abgleich, Small Config ohne Ausbildungs-Apps",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.27.0"
+    "title": "capulus-core v4.61.0",
+    "body": "Neu: capulus-core: Mail-Router startet per IMAP-Trigger bei neuer Mail, Testmodus aus",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.61.0"
   },
   {
-    "id": "capulus-core-v4.26.0",
-    "date": "2026-12-13",
+    "id": "capulus-core-v4.60.1",
+    "date": "2026-12-22",
+    "tag": "Fix",
+    "title": "capulus-core v4.60.1",
+    "body": "Behoben: capulus-core: Mail-Router liest Base64-KeyFile und prüft DKIM für dlrg.org statt DMARC",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.60.1"
+  },
+  {
+    "id": "capulus-core-v4.60.0",
+    "date": "2026-12-22",
     "tag": "Feature",
-    "title": "capulus-core v4.26.0",
-    "body": "Neu: deps: Update argocd/apps/prod/paperless-ngx; deps: Update argocd/apps/tech/isc-manager-bot; deps: Update argocd/apps/tech/mattermost und 14 weitere",
-    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.26.0"
+    "title": "capulus-core v4.60.0",
+    "body": "Neu: capulus-core: n8n-Workflow Mail-Router verteilt den Posteingang mit Absender-, Token- und Ort-Prüfung. Behoben: capulus-core: Instagram-Workflow nimmt das Kennzeichen INSTAGRAM1002011 an, ISC-News liest den Ordner ISC-NEWS",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.60.0"
+  },
+  {
+    "id": "capulus-core-v4.59.3",
+    "date": "2026-12-22",
+    "tag": "Fix",
+    "title": "capulus-core v4.59.3",
+    "body": "Behoben: capulus-core: KeyFile.json an Mails ignorieren, nicht als Auftrag, Bild oder Anhang verarbeiten; capulus-core: mail-router.json aus dem KeyFile-PR entfernen",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.59.3"
+  },
+  {
+    "id": "capulus-core-v4.59.2",
+    "date": "2026-12-22",
+    "tag": "Fix",
+    "title": "capulus-core v4.59.2",
+    "body": "Behoben: capulus-core: Bildlinks ohne Dateiname (SharePoint /:i:/, OneDrive) erkennen und Mails ohne Bild-Anhang blockieren",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.59.2"
+  },
+  {
+    "id": "capulus-core-v4.59.1",
+    "date": "2026-12-22",
+    "tag": "Fix",
+    "title": "capulus-core v4.59.1",
+    "body": "Behoben: capulus-core: Links in WhatsApp-Nachrichten lesbar darstellen, Tracking entfernen und Linkvorschau einschalten",
+    "url": "https://github.com/pkr-lab/capulus-core/releases/tag/v4.59.1"
   }
 ]
