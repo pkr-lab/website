@@ -25,7 +25,7 @@
     "name": "capulus-wiki-sync",
     "summary": "Spiegelt das Docs-Repo als Seitenbaum nach Wiki.js, mit umgeschriebenen Links und Bildern.",
     "stack": ["Python", "Docker", "Wiki.js"],
-    "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/capulus/capulus-core/wiki-sync"
+    "docs": "https://wiki-prod.pkr-lab.de/en/pkr-docs/capulus/capulus-core/0b000-projekt/0b006-wikisync"
   },
   {
     "repo": "capulus-operator",
