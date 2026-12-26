@@ -170,11 +170,11 @@
       if (until && !isNaN(until.getTime()) && until.getTime() < Date.now()) return;
       var level = statusLevels[status.level] ? status.level : "info";
       var period = statusPeriod(status, until);
-      renderStatusBanner(status, level, period);
-
       var slot = document.querySelector("[data-status-block]");
       var clusterWide = Array.isArray(status.areas) && status.areas.indexOf("Gesamter Cluster") !== -1;
+      // nur ein Hinweis: der große Block ersetzt auf seinen Seiten den Streifen oben
       if (slot && level === "maintenance" && clusterWide) renderClusterBlock(slot, status, period);
+      else renderStatusBanner(status, level, period);
     })
     .catch(function () {});
 
