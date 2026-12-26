@@ -66,12 +66,22 @@ jobs:
 
       - name: Commit
         run: |
+          cp data/status.json "$RUNNER_TEMP/status.json"
+          git checkout -- data/status.json
+          if git ls-remote --exit-code --heads origin status-data >/dev/null; then
+            git fetch --depth 1 origin status-data
+            git switch -C status-data FETCH_HEAD
+          else
+            git switch --orphan status-data
+          fi
+          mkdir -p data
+          cp "$RUNNER_TEMP/status.json" data/status.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/status.json
           git diff --cached --quiet && exit 0
           git commit -m "chore(status): Status-Hinweis aktualisiert [skip ci]"
-          git push
+          git push origin HEAD:status-data
 
   deploy:
     needs: update

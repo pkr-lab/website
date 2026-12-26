@@ -24,6 +24,16 @@ jobs:
           ref: main
           persist-credentials: false
 
+      - name: Status-Hinweis vom Branch status-data übernehmen
+        run: |
+          set -euo pipefail
+          rc=0
+          git ls-remote --exit-code --heads origin status-data >/dev/null || rc=$?
+          if [ "$rc" -eq 2 ]; then exit 0; fi
+          if [ "$rc" -ne 0 ]; then exit "$rc"; fi
+          git fetch --depth 1 origin status-data
+          git show FETCH_HEAD:data/status.json > data/status.json
+
       - name: Seite mit sauberen URLs bauen
         run: node scripts/build-site.mjs
 
