@@ -22,6 +22,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+          fetch-depth: 0
           persist-credentials: false
 
       - name: Status-Hinweis vom Branch status-data übernehmen
@@ -33,6 +34,14 @@ jobs:
           if [ "$rc" -ne 0 ]; then exit "$rc"; fi
           git fetch --depth 1 origin status-data
           git show FETCH_HEAD:data/status.json > data/status.json
+
+      - name: Release-Verlauf erzeugen
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/build-releases.mjs || echo "::warning::Release-Verlauf nicht erzeugt, es gilt der Stand aus dem Repo"
+
+      - name: SEO-Dateien erzeugen
+        run: node scripts/build-seo.mjs
 
       - name: Seite mit sauberen URLs bauen
         run: node scripts/build-site.mjs
