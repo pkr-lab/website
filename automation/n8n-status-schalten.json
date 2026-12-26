@@ -1,5 +1,5 @@
 {
-  "name": "EDV-Kretzer – Status-Hinweis schalten",
+  "name": "website – Status-Hinweis schalten",
   "nodes": [
     {
       "parameters": {
@@ -138,7 +138,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.github.com/repos/pkr-lab/EDV-Kretzer/actions/workflows/status.yml/dispatches",
+        "url": "https://api.github.com/repos/pkr-lab/website/actions/workflows/status.yml/dispatches",
         "authentication": "genericCredentialType",
         "genericAuthType": "httpHeaderAuth",
         "sendHeaders": true,
@@ -176,7 +176,7 @@
     },
     {
       "parameters": {
-        "content": "## Status-Hinweis schalten\nStartet den GitHub-Workflow Status-Hinweis im Repo EDV-Kretzer. Der Workflow schreibt data/status.json und deployt.\n\nBenötigt die Zugangsdaten GitHub PAT (Status-Schalter) mit der Berechtigung Actions: Read and write für das Repo pkr-lab/EDV-Kretzer.\n\nDie Bereiche stehen im Formular-Knoten und lassen sich dort ändern.",
+        "content": "## Status-Hinweis schalten\nStartet den GitHub-Workflow Status-Hinweis im Repo website. Der Workflow schreibt data/status.json auf den Branch status-data und deployt.\n\nBenötigt die Zugangsdaten GitHub PAT (Status-Schalter) mit der Berechtigung Actions: Read and write für das Repo pkr-lab/website.\n\nDie Bereiche stehen im Formular-Knoten und lassen sich dort ändern.",
         "height": 220,
         "width": 380
       },
