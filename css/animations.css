@@ -19,13 +19,6 @@
   100% { transform: translate(-50%, 28px); opacity: 0; }
 }
 
-@keyframes loadflow-branch-dot {
-  0%, 15%   { opacity: 0; transform: translate(-50%, 0); }
-  30%       { opacity: 1; }
-  55%       { opacity: 1; transform: translate(-50%, 28px); }
-  65%, 100% { opacity: 0; transform: translate(-50%, 28px); }
-}
-
 @keyframes loadflow-meter {
   0%, 12%   { width: 14%; }
   45%, 65%  { width: 88%; }

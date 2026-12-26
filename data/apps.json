@@ -94,18 +94,54 @@
     "name": "Argo Workflows",
     "icon": "⚙️",
     "categories": ["Automatisierung", "Infrastruktur"],
-    "description": "Private CI/CD-Pipelines innerhalb des Clusters, mit MinIO als S3-kompatiblem Artefakt-Speicher.",
+    "description": "Private CI/CD-Pipelines innerhalb des Clusters, mit Garage als S3-kompatiblem Artefakt-Speicher.",
     "tags": ["CI/CD", "Pipelines"],
     "url": "https://argoproj.github.io/workflows/"
   },
   {
-    "id": "minio",
-    "name": "MinIO",
+    "id": "garage",
+    "name": "Garage",
     "icon": "🗃️",
     "categories": ["Infrastruktur", "Medien & Storage"],
-    "description": "S3-kompatibler Objektspeicher – Artefakt-Store für Argo Workflows und Backend für weitere Dienste.",
+    "description": "S3-kompatibler Objektspeicher – Artefakt-Store für Argo Workflows.",
     "tags": ["S3", "Objektspeicher"],
-    "url": "https://min.io/"
+    "url": "https://garagehq.deuxfleurs.fr/"
+  },
+  {
+    "id": "mattermost",
+    "name": "Mattermost",
+    "icon": "💬",
+    "categories": ["Kommunikation"],
+    "description": "Selbst gehosteter Team-Chat für den Verein.",
+    "tags": ["Chat", "Team"],
+    "url": "https://mattermost.com/"
+  },
+  {
+    "id": "plaudi",
+    "name": "Plaudi",
+    "icon": "🗨️",
+    "categories": ["Produktivität"],
+    "description": "Selbst gebauter Chat mit eigenem Verlauf je Chat und Anzeige von Nutzungslimit und Kontext.",
+    "tags": ["Eigenbau", "Assistenz"],
+    "url": "https://github.com/pkr-lab/chatbot"
+  },
+  {
+    "id": "nanomdm",
+    "name": "NanoMDM",
+    "icon": "📱",
+    "categories": ["Sicherheit & Identity", "Infrastruktur"],
+    "description": "Quelloffener MDM-Server, der die Vereins-iPads verwaltet.",
+    "tags": ["MDM", "iPad"],
+    "url": "https://github.com/micromdm/nanomdm"
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "icon": "🧠",
+    "categories": ["Automatisierung"],
+    "description": "Lokales Sprachmodell auf einem per Wake-on-LAN geweckten PC, liefert Antwortentwürfe für Mails und Tickets.",
+    "tags": ["KI", "Lokal"],
+    "url": "https://ollama.com/"
   },
   {
     "id": "n8n",

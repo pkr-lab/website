@@ -1220,21 +1220,6 @@ p {
   animation: loadflow-meter 10s ease-in-out infinite;
 }
 
-.loadflow-split {
-  display: flex;
-  gap: clamp(40px, 20vw, 130px);
-  height: 32px;
-  margin-block: 0.5em;
-}
-.loadflow-branch {
-  position: relative;
-  width: 2px;
-  height: 100%;
-  background: var(--glass-border);
-}
-.loadflow-branch .loadflow-dot { animation: loadflow-branch-dot 10s ease-in-out infinite; }
-.loadflow-branch.b1 .loadflow-dot { animation-delay: 0.15s; }
-
 .loadflow-row {
   display: flex;
   flex-wrap: wrap;
@@ -1966,6 +1951,12 @@ textarea.verify-input { min-height: 140px; resize: vertical; }
 }
 
 /* ---------- Handy-Feinschliff ---------- */
+/* Offenes Menü: Status-Streifen ausblenden, sonst rutscht der Header über die ersten Menüpunkte */
+@media (max-width: 959px) {
+  body:has(.mobile-menu.open) .status-banner { display: none; }
+}
+/* lange Wörter wie "Datenschutzerklärung" umbrechen */
+h1 { overflow-wrap: break-word; hyphens: auto; }
 code { overflow-wrap: anywhere; }
 a, button { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
 
@@ -1991,6 +1982,7 @@ a, button { -webkit-tap-highlight-color: transparent; touch-action: manipulation
   body:has(.mobile-menu.open) .info-banner,
   body:has(.mobile-menu.open) .chat-fab { display: none; }
   .btn-sm { min-height: 40px; }
+  .gallery-strip { grid-template-columns: 1fr; }
   .footer-col ul { gap: 0; }
   .footer-col a { display: inline-block; padding-block: 0.6em; }
   .social-row a { width: 44px; height: 44px; }
