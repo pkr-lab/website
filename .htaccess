@@ -1,0 +1,10 @@
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=2592000"
+  Header always set Content-Security-Policy "frame-ancestors 'none'; base-uri 'self'; object-src 'none'; form-action 'self'"
+  # Nur Meldemodus: Verstöße erscheinen in der Browser-Konsole, blockiert wird nichts
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; script-src 'self' https://support-tech.pkr-lab.de; style-src 'self' 'unsafe-inline' https://support-tech.pkr-lab.de; img-src 'self' data: https://support-tech.pkr-lab.de; font-src 'self' https://support-tech.pkr-lab.de; media-src 'self' https://support-tech.pkr-lab.de; connect-src 'self' https://support-tech.pkr-lab.de wss://support-tech.pkr-lab.de https://ticket-gate-tech.pkr-lab.de https://status-prod.pkr-lab.de"
+</IfModule>

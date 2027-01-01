@@ -10,7 +10,7 @@ import path from "node:path";
 import { createRewriter, findLinkErrors, outputFile } from "./lib/site.mjs";
 
 const OUT = "dist";
-const COPY = ["css", "js", "assets", "data", "robots.txt", "sitemap.xml"];
+const COPY = ["css", "js", "assets", "data", "robots.txt", "sitemap.xml", ".htaccess"];
 
 const pages = readdirSync(".").filter((name) => name.endsWith(".html"));
 if (!pages.includes("index.html")) {
